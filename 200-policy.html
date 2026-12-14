@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en" class="policy-crt-fix">
+<head>
+    <meta name="cult-build" content="experiment-02">
+    <meta charset="UTF-8">
+    <script src="js__native-video-palette.js?v=cult192-exp02-polish2"></script>
+    <script src="js__audio-bootstrap.js?v=cult192-9"></script>
+    <link rel="preload" href="fonts__TradeGothicNextLTPro-Cn.woff2" as="font" type="font/woff2" crossorigin>
+    <script>
+      (function () {
+        var h = window.location.hostname;
+        var isLocal = h === "localhost" || h === "127.0.0.1" || h === "::1";
+        if (window.location.protocol === "http:" && !isLocal) {
+          window.location.replace(
+            "https://" + window.location.host + window.location.pathname + window.location.search + window.location.hash
+          );
+        }
+      })();
+    </script>
+    <script>
+      (function () {
+        var ua = navigator.userAgent || '';
+        if (/CriOS|FxiOS|EdgiOS|OPiOS|OPT\//.test(ua)) return;
+        var touchMac = navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
+        var isAppleMobile = /iPhone|iPad|iPod/.test(ua) || touchMac;
+        var isMacSafari = /Macintosh/.test(ua) && /AppleWebKit/.test(ua) && !/Chrome/.test(ua);
+        if (isMacSafari || (isAppleMobile && /Safari/.test(ua))) {
+          document.documentElement.classList.add('safari-no-text-noise');
+        }
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>project://cult</title>
+<meta name="description" content="project://cult — a Zyberlane concept project. An independent recreation of cult's Miami / Moscow creative production site, rebuilt with its full motion system, sound and CRT treatment.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="project://cult">
+<meta property="og:title" content="project://cult — concept project by Zyberlane">
+<meta property="og:description" content="project://cult — a Zyberlane concept project. An independent recreation of cult's Miami / Moscow creative production site, rebuilt with its full motion system, sound and CRT treatment.">
+<meta property="og:image" content="https://project-cult-website-zyberlane.vercel.appimg__og-cult.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="project://cult in red ASCII type on black">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="project://cult — concept project by Zyberlane">
+<meta name="twitter:description" content="project://cult — a Zyberlane concept project. An independent recreation of cult's Miami / Moscow creative production site, rebuilt with its full motion system, sound and CRT treatment.">
+<meta name="twitter:image" content="https://project-cult-website-zyberlane.vercel.appimg__og-cult.jpg">
+<meta name="theme-color" content="#000000">
+
+    <link rel="stylesheet" href="css__reset.css?v=cult192-5">
+    <link rel="stylesheet" href="css__style.css?v=cult192-6">
+    <link rel="stylesheet" href="css__fonts.css?v=cult192-5">
+    <link id="cult-favicon" rel="icon" type="image/svg+xml" href="img__fav2.ico">
+<link rel="stylesheet" href="css__refinements.css?v=cult192-exp02-polish2">
+<link rel="stylesheet" href="css__cursor.css?v=cult192-8">
+<link rel="stylesheet" href="css__fixes-v9.css?v=cult192-9">
+    <link rel="stylesheet" href="css__experiment-02.css?v=cult192-exp02-earth225">
+<link rel="stylesheet" href="css__credits.css?v=1">
+</head>
+<script>
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+
+    function resetScroll() {
+      // Вертикаль + горизонталь (иначе на policy может остаться "уехавший" scrollLeft)
+      window.scrollTo({ left: 0, top: 0 });
+      try { document.documentElement.scrollLeft = 0; } catch (e) {}
+      try { document.body.scrollLeft = 0; } catch (e) {}
+    }
+
+    window.addEventListener('load', () => {
+      resetScroll();
+      // На некоторых браузерах после первого layout значение может возвращаться — фиксируем повторно.
+      requestAnimationFrame(resetScroll);
+    });
+
+    // Если страница вернулась из bfcache.
+    window.addEventListener('pageshow', (e) => {
+      if (e && e.persisted) {
+        resetScroll();
+      }
+    });
+</script>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute;pointer-events:none" xmlns="http://www.w3.org/2000/svg"><defs><filter id="cult-ascii-red" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1 0 0 0 0" result="coverage"/><feFlood flood-color="#ff0000" result="ink"/><feComposite in="ink" in2="coverage" operator="in" result="paint"/><feFlood flood-color="#000000" result="paper"/><feMerge><feMergeNode in="paper"/><feMergeNode in="paint"/></feMerge></filter><filter id="cult-ascii-green" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1 0 0 0 0" result="coverage"/><feFlood flood-color="#00ff00" result="ink"/><feComposite in="ink" in2="coverage" operator="in" result="paint"/><feFlood flood-color="#ff0000" result="paper"/><feMerge><feMergeNode in="paper"/><feMergeNode in="paint"/></feMerge></filter><filter id="cult-ascii-green-transparent" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1 0 0 0 0" result="coverage"/><feFlood flood-color="#00ff00" result="ink"/><feComposite in="ink" in2="coverage" operator="in" result="paint"/></filter></defs></svg>
+<script>try{if(localStorage.getItem("cult-crazy-mode")==="1")document.body.classList.add("crazy-mode");}catch(e){}</script>
+    <div class="wrapper">
+        <div class="container crt-main">
+            <header class="header__wrapper">
+        
+
+                <div class="header__container-top">
+                    <ul class="header__inner grid-main">
+                        <li class="header__inner-el el6">
+                            ©
+                        </li>
+                        <li class="header__inner-el el7">
+                            <a href="/">
+                                <img src="img__header__logo-v9.webp" alt="" class="header__logo" decoding="async">
+                                <img src="img__header__logo-v9.webp" alt="" class="header__logo-alt" decoding="async">
+                            </a>
+                        </li>
+                        <li class="header__inner-el el8">
+                            .Connect
+                        </li>
+                    </ul>
+                </div>
+                <div class="header__container-bot">
+                    <ul class="header__inner grid-main">
+                        <div class="live-type-group" 
+                             data-wrapper-selector=".header__nav-link, .header__nav-text"
+                             data-wrapper-delay="1"
+                             data-line-delay="1"
+                             data-cps="26"
+                             data-no-scroll="true"
+                             style="display: contents;">
+                            
+                             <li class="header__inner-el el1">
+                                <a class="header__nav-link" href="/#about">about</a>
+                                <a class="header__nav-link" href="/work">work</a>
+                            </li>
+                            <li class="header__inner-el el2">
+                                <a class="header__nav-link" href="/playground">process</a>
+                                <a class="header__nav-link" href="/#services">services</a>
+                            </li>
+                            <li class="header__inner-el el3">
+                                <span class="header__nav-text">
+                                    <p>sound</p>
+                                    <p>mode</p>
+                                    
+                                </span>
+                                <span>
+                                    <a class="header__nav-link" href="#" data-cult-sound data-live-dynamic>[off]</a>
+                                    <a class="header__nav-link" id="header-nav-link-mode" >[saint]</a>
+                                </span>
+                            </li>
+                            <li class="header__inner-el el4">
+                                <span class="header__nav-text">
+                                    <p>moscow:</p>
+                                    <p>miami:</p>
+                                </span>
+                                <span class="header__nav-text">
+                                    --:-- --<br>
+                                    --:-- --
+                                </span>
+                            </li>
+                            <li class="header__inner-el el5">
+                                <span>
+                                    project
+                                </span>
+                                <span>
+                                    ://cult
+                                </span>
+                            </li>
+                        </div>
+                        
+                    </ul>
+                </div>
+
+                <div class="formpop__wrapper popup" aria-hidden="true">
+                    <svg viewBox="0 0 728 448" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect id="playg-pop-rect-bg" x="4.5" y="4.5" width="719" height="439" fill="black" />
+                        <rect id="playg-pop-rect-stroke" x="4.5" y="4.5" width="719" height="439" stroke="#FF0000" />
+                        <rect id="playg-pop-corner-1" width="8" height="8" fill="#FF0000" />
+                        <rect id="playg-pop-corner-2" x="720" width="8" height="8" fill="#FF0000" />
+                        <rect id="playg-pop-corner-3" y="440" width="8" height="8" fill="#FF0000" />
+                        <rect id="playg-pop-corner-4" x="720" y="440" width="8" height="8" fill="#FF0000" />
+                    </svg>
+                    <svg class="mob" viewBox="0 0 358 518" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect id="playg-pop-rect-bg-mob"  fill="black" />
+                        <rect id="playg-pop-rect-stroke-mob"  stroke="#FF0000" />
+                        <rect id="playg-pop-corner-1-mob"  width="8" height="8" fill="#FF0000" />
+                        <rect  id="playg-pop-corner-2-mob" x="350" width="8" height="8" fill="#FF0000" />
+                        <rect id="playg-pop-corner-3-mob" y="510" width="8" height="8" fill="#FF0000" />
+                        <rect id="playg-pop-corner-4-mob" x="350" y="510" width="8" height="8" fill="#FF0000" />
+                      </svg>
+                    <div class="formpop__content-container popup__content">
+                        <div class="formpop__content-wrapper popup__body">
+                            <div class="formpop__loading-wrapper">
+                                <div class="formpop__loading">
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+                                    <span class="formpop__loading-el"></span>
+
+                                </div>
+                                <div class="formpop__loading-text">
+                                    <p>initialisation...</p>
+                                    <p id="formpop-loading-percent">0%</p>
+                                </div>
+                            </div>
+
+                            
+
+                            <div class="formpop__text-wrapper">
+                                <form action="" novalidate>
+
+                                    <p class="formpop__text-intro">we’Re here (to make culture) {<br>
+                                        <span class="formpop__question">?</span> are you 'ready':<br>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;to change()<br>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.centary?():<br>
+                                    </p>
+    
+                                    <div class="formpop__options custom-radio-wrapper">
+                                        <input id="formpop-opt-matrix" type="radio" name="formpop-option" value="matrix">
+                                        <label for="formpop-opt-matrix">.let's see(matrix)</label>
+    
+                                        <input id="formpop-opt-blue" type="radio" name="formpop-option" value="blue">
+                                        <label for="formpop-opt-blue">.i'll take(blue one);</label>
+                                    </div>
+    
+                                    <div class="formpop__answer formpop__answer--blue">
+                                        <p>
+                                            &nbsp;&nbsp;wake up;<br>
+                                            neo:<br>
+                                            &nbsp;&nbsp;the matrix has you({<br>
+                                                &nbsp;&nbsp;&nbsp;&nbsp;follow: 'the white rabbit'<br>
+                                                &nbsp;&nbsp;});<br>
+                                        }</p>
+                                    </div>
+    
+                                    <div class="formpop__answer formpop__answer--matrix">
+                                        <p>
+                                            <span class="formpop__question">?</span> where do you want to scale?  
+                                        </p>
+                                        <div class="formpop__scale custom-radio-wrapper">
+                                            <input id="formpop-scale-digital" type="radio" name="formpop-scale" value="digital">
+                                            <label for="formpop-scale-digital">.digital</label>
+                    
+                                            <input id="formpop-scale-branding" type="radio" name="formpop-scale" value="branding">
+                                            <label for="formpop-scale-branding">.branding</label>  
+                                            
+                                            <input id="formpop-scale-cgi" type="radio" name="formpop-scale" value="cgi">
+                                            <label for="formpop-scale-cgi">.CGI</label>
+                                        </div>
+
+                                        <div class="formpop__answer-details">
+                                            <p class="formpop__field-row">
+                                                <span class="formpop__field-row-text"><span class="formpop__question">?</span> what’s your name?</span>
+                                                <input type="text" name="formpop-name" autocomplete="name" required maxlength="120">
+                                            </p>
+                                            <p class="formpop__field-row">
+                                                <span class="formpop__field-row-text"><span class="formpop__question">?</span> you have some e*(mail)?</span>
+                                                <input type="email" name="formpop-email" autocomplete="email" required maxlength="254">
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <p class="formpop__final-text">      last(one)<br>
+                                        &nbsp;&nbsp;.your((credit) = > {<br>
+                                            &nbsp;&nbsp;&nbsp;&nbsp;card('cvv');<br>
+                                            &nbsp;&nbsp;}) jk, let’s</p>
+
+                                    <button type="submit" class="formpop__btn">[connect]</button>
+                                </form>
+                               
+                            </div>
+
+
+                            <div class="formpop__sucess-wrapper">
+                                <p>
+                                    culture season (approachin') {<br>
+                                        ? wait for a 'sign':<br>
+                                            or our response()<br>
+                                              .by e-mail():<br>
+                                    }<br>
+                                        
+                                </p>
+                                <button class="formpop__sucess-btn">[go back]</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pascalpop__wrapper popup " aria-hidden="true">
+                    <svg viewBox="0 0 728 448" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect id="header-pop-rect-bg" x="4.5" y="4.5" width="719" height="439" fill="black" />
+                        <rect id="header-pop-rect-stroke" x="4.5" y="4.5" width="719" height="439" stroke="#FF0000" />
+                        <rect id="header-pop-corner-1" width="8" height="8" fill="#FF0000" />
+                        <rect id="header-pop-corner-2" x="720" width="8" height="8" fill="#FF0000" />
+                        <rect id="header-pop-corner-3" y="440" width="8" height="8" fill="#FF0000" />
+                        <rect id="header-pop-corner-4" x="720" y="440" width="8" height="8" fill="#FF0000" />
+                    </svg>
+                    <svg class="mob" viewBox="0 0 358 518" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect id="header-pop-rect-bg-mob"  fill="black" />
+                        <rect id="header-pop-rect-stroke-mob"  stroke="#FF0000" />
+                        <rect id="header-pop-corner-1-mob"  width="8" height="8" fill="#FF0000" />
+                        <rect  id="header-pop-corner-2-mob" x="350" width="8" height="8" fill="#FF0000" />
+                        <rect id="header-pop-corner-3-mob" y="510" width="8" height="8" fill="#FF0000" />
+                        <rect id="header-pop-corner-4-mob" x="350" y="510" width="8" height="8" fill="#FF0000" />
+                    </svg>
+                    <div class="pascalpop__content-container popup__content">
+                        <div class="pascalpop__content-wrapper popup__body">
+                            <div class="pascalpop__loading-wrapper">
+                                <div class="pascalpop__loading-wrapper-row">
+                                    <p>how you even</p>
+                                </div>
+                                <div class="pascalpop__loading-wrapper-row">
+                                    <p>secret://cult</p>
+                                    <img src="img__header__logo-big.svg" alt="" class="pascalpop__loading-img" decoding="async">
+                                    <img src="img__header__logo-big-alt.svg" alt="" class="pascalpop__loading-img-alt" decoding="async">
+                                    <p>©2006</p>
+                                </div>
+                                <div class="pascalpop__loading-wrapper-row">
+                                    <p>got inhere?</p>
+                                </div>
+                            </div>
+
+
+                            <div class="pascalpop__text-wrapper">
+                                <p class="pascalpop__text-main">
+                                    culture season approachin'<br>
+                                    &nbsp;&nbsp;Fuck<br>
+                                    whatever &nbsp;&nbsp;&nbsp;&nbsp;  [ y'all been hearin' ]<br>
+                                    &nbsp;&nbsp;Fuck what,<br>
+                                    fuck whatever<br>
+                                    y'all been making'<br>
+                                    ---------<br>
+                                    A monster about<br>
+                                    &nbsp;&nbsp;to come alive again<br>
+                                    Soon as I pull up<br>
+                                    ---<br>
+                                    and park the Benz<br>
+                                    We get this bitch shaking<br>
+                                    ---------<br>
+                                    like Parkinson's<br>
+                                    Take my number and lock it in<br>
+                                    &nbsp;&nbsp;Indian hair, no moccasins
+                                </p>
+                            
+                              
+
+                                <p class="pascalpop__options-text"> 
+                                    ? What Kanye's song is cult manifesto?
+                                </p>
+                            
+                                <div class="pascalpop__options custom-radio-wrapper">
+                                    <input id="pascalpop-song-cold" type="radio" name="pascalpop-song" value="cold">
+                                    <label for="pascalpop-song-cold">cold</label>
+                            
+                                    <input id="pascalpop-song-onsight" type="radio" name="pascalpop-song" value="on-sight">
+                                    <label for="pascalpop-song-onsight">on sight</label>
+                                </div>
+                            </div>
+
+
+                            <div class="pascalpop__text-wrapper wrong">
+                                <p>
+                                    Well that’s cool,<br>
+                                    baby girl,<br>
+                                    do ya thing...<br>
+                                    ---------<br>
+                                    But may be...<br>
+                                    another one?<br>
+                             
+                                </p>
+                                <div class="pascalpop__wrong-options custom-radio-wrapper">
+                                    <input id="pascalpop-wrong-try" type="radio" name="pascalpop-wrong" value="try">
+                                    <label for="pascalpop-wrong-try">try</label>
+                                    
+                                    <input id="pascalpop-wrong-leave" type="radio" name="pascalpop-wrong" value="leave">
+                                    <label for="pascalpop-wrong-leave">leave</label>
+                                </div>
+
+                                <video crossorigin="anonymous" preload="none" data-src="media__Kanye-Green.webm" muted playsinline webkit-playsinline loop class="pascalpop__wrong-vid"></video>
+                            </div>
+
+
+
+                            <div class="pascalpop__dj-wrapper">
+                                <div class="pascalpop__dj-left">
+                                    <img src="img__header__dj-img-new.svg" alt="" class="pascalpop__dj-left-img" decoding="async">
+                                    <img src="img__header__dj-img-new-alt.svg" alt="" class="pascalpop__dj-left-img-alt" decoding="async">
+                                    <img class="pascalpop__dj-left-img mob" src="img__header__dj-img-mob.svg" alt="" decoding="async">
+                                    <img class="pascalpop__dj-left-img-alt mob" src="img__header__dj-img-mob-alt.svg" alt="" decoding="async">
+
+                                    <div class="pascalpop__dj-left-btn-wrapper">
+                                        <button class="pascalpop__dj-left-btn"></button>
+                                        <button class="pascalpop__dj-left-btn"></button>
+                                        <button class="pascalpop__dj-left-btn"></button>
+                                        <button class="pascalpop__dj-left-btn"></button>
+                                        <button class="pascalpop__dj-left-btn"></button>
+                                        <button class="pascalpop__dj-left-btn"></button>
+                                        <button class="pascalpop__dj-left-btn"></button>
+                                        <button class="pascalpop__dj-left-btn"></button>
+                                        <button class="pascalpop__dj-left-btn"></button>
+                                        <button class="pascalpop__dj-left-btn"></button>
+                                        <button class="pascalpop__dj-left-btn"></button>
+                                        <button class="pascalpop__dj-left-btn"></button>
+                                        <span class="mob">
+                                            <button class="pascalpop__dj-left-btn"></button>
+                                            <button class="pascalpop__dj-left-btn"></button>
+                                            <button class="pascalpop__dj-left-btn"></button>
+                                            <button class="pascalpop__dj-left-btn"></button>
+                                        </span>
+                                    </div>
+
+                                    <div class="pascalpop__dj-left-btnsmall-wrapper">
+                                        <button class="pascalpop__dj-left-btnsmall"></button>
+                                        <span></span>
+                                        <button class="pascalpop__dj-left-btnsmall"></button>
+                                        <span></span>
+                                        <button class="pascalpop__dj-left-btnsmall"></button>
+                                        <span></span>
+                                        <button class="pascalpop__dj-left-btnsmall"></button>
+                                    </div>
+
+                                    <div class="pascalpop__dj-left-bot-btn-wrapper">
+                                        <button class="pascalpop__dj-left-bot-btn"></button>
+                                        <button class="pascalpop__dj-left-bot-btn"></button>
+                                        <button class="pascalpop__dj-left-bot-btn"></button>
+                                    </div>
+                                </div>
+
+                                <div class="pascalpop__dj-right-wrapper">
+                                    <div class="pascalpop__dj-right-top-wrapper">
+                                        <img src="img__header__dj-img-top.svg" alt="" class="pascalpop__dj-right-top-img" decoding="async">
+                                        <img src="img__header__dj-img-top-alt.svg" alt="" class="pascalpop__dj-right-top-img-alt" decoding="async">
+                    
+                                        
+                                    </div>
+                                    <div class="pascalpop__dj-right-btn-wrapper">
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__cult1.mp3">
+                                            <p>
+                                                a<br>
+                                                synth 1
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__cult2.mp3">
+                                            <p>
+                                                s<br>
+                                                synth 2
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__cult3.mp3">
+                                            <p>
+                                                d<br>
+                                                synth 3
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__cult4.mp3">
+                                            <p>
+                                                f<br>
+                                                synth 4
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__cult5.mp3">
+                                            <p>
+                                                g<br>
+                                                synth 5
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__coldguitar.mp3" data-pad-action="track">
+                                            <p>
+                                                h<br>
+                                                guitar
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__cold12.mp3">
+                                            <p>
+                                                j<br>
+                                                cold
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__uare.mp3">
+                                            <p>
+                                                k<br>
+                                                you are
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__coldas.mp3">
+                                            <p>
+                                                z<br>
+                                                as ice
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__sacro.mp3">
+                                            <p>
+                                                x<br>
+                                                sacrafice
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__kanye_vocals.mp3">
+                                            <p>
+                                                c<br>
+                                                kanye
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__djkhaled.mp3">
+                                            <p>
+                                                v<br>
+                                                dj khaled
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__phone.mp3">
+                                            <p>
+                                                b<br>
+                                                headphone
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__kingcole.mp3">
+                                            <p>
+                                                n<br>
+                                                king cole
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-sound="music__dj__colddrop.mp3" data-pad-action="track">
+                                            <p>
+                                                p<br>
+                                                drop
+                                            </p>
+                                        </button>
+                                        <button class="pascalpop__dj-right-btn" data-pad-action="stop">
+                                            <p>
+                                                m<br>
+                                                stop
+                                            </p>
+                                        </button>
+                                        
+                                        
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        <div class="leadpop__wrapper popup" aria-hidden="true">
+            <svg viewBox="0 0 728 448" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect id="lead-pop-rect-bg" x="4.5" y="4.5" width="719" height="439" fill="black" />
+                <rect id="lead-pop-rect-stroke" x="4.5" y="4.5" width="719" height="439" stroke="#FF0000" />
+                <rect id="lead-pop-corner-1" width="8" height="8" fill="#FF0000" />
+                <rect id="lead-pop-corner-2" x="720" width="8" height="8" fill="#FF0000" />
+                <rect id="lead-pop-corner-3" y="440" width="8" height="8" fill="#FF0000" />
+                <rect id="lead-pop-corner-4" x="720" y="440" width="8" height="8" fill="#FF0000" />
+            </svg>
+            <svg class="mob" viewBox="0 0 358 518" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect id="lead-pop-rect-bg-mob" fill="black" />
+                <rect id="lead-pop-rect-stroke-mob" stroke="#FF0000" />
+                <rect id="lead-pop-corner-1-mob" width="8" height="8" fill="#FF0000" />
+                <rect id="lead-pop-corner-2-mob" x="350" width="8" height="8" fill="#FF0000" />
+                <rect id="lead-pop-corner-3-mob" y="510" width="8" height="8" fill="#FF0000" />
+                <rect id="lead-pop-corner-4-mob" x="350" y="510" width="8" height="8" fill="#FF0000" />
+            </svg>
+            <div class="leadpop__content-container popup__content">
+                <div class="leadpop__content-wrapper popup__body">
+                    <div class="leadpop__text-wrapper">
+                        <p>
+                            ? Did you (realize) {<br>
+                            That you were<br>
+                            a champion() in their eyes?<br>
+                            Yes, I did<br>
+                            }
+                        </p>
+                        <video crossorigin="anonymous" class="leadpop__video" preload="none" data-src="media__Kanye-Black.webm" playsinline webkit-playsinline muted loop></video>
+                    </div>
+                </div>
+            </div>
+        </div>
+                <span class="formpop__blur popup__blur"></span>
+                <span class="pascalpop__blur popup__blur"></span>
+        <span class="leadpop__blur popup__blur"></span>
+
+                <span class="work__transition">
+
+                </span>
+            </header>
+            <main>
+                <div class="policy__wrapper grid-main">
+                   <div class="policy__title-wrapper">
+                        <h2>p<span>r</span><span>i</span><span>v</span>acy
+                        </h2>
+                        <div>
+                            <h2><span>p</span>ol<span>i</span>c<span>y</span>? no,</h2>
+                            <h2>it’s</h2>
+                        </div>
+                        <div>
+                            <h2>n<span>e</span><span>w</span></h2>
+                            <h2>s<span>l</span><span>a</span>v<span>e</span>s</h2>
+                        </div>
+                        <div>
+                            <h2>p<span>o</span>l<span>i</span>cy</h2>
+                            <h2>©</h2>
+                        </div>    
+                   </div>
+
+                   <div class="policy__ye-container">
+                    <video crossorigin="anonymous" class="policy__ye-video" preload="none" data-src="media__Kanye-Black.webm" playsinline webkit-playsinline muted loop></video>
+                   </div>
+
+
+                   <div class="policy__par-wrapper">
+                    <div class="policy__par-left-wrapper">
+                        <p>/**<br>
+                            &nbsp;*  PROJECT: NEW_SLAVES<br>
+                            &nbsp;* ARTIST: KANYE_WEST<br>
+                            &nbsp;*/</p>
+                        <p>
+                            [bridge]
+                        </p>
+                        <p>
+                            verse://2
+                            &nbsp;&nbsp;[kanye*west]
+                        </p>
+                        <p>
+                            [bridge]
+                        </p>
+                        <p>
+                            outro://<br>
+                            &nbsp;&nbsp;[ye*frank]
+                        </p>
+                        <p>
+                            privacy://<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;[policy]
+                        </p>
+                    </div>
+                        
+                        <p>
+                            momma:// raised(in_era) {<br>
+                                &nbsp;&nbsp;clean * water<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;only >> served<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;to("fairer_skin")<br><br>
+                              
+                                &nbsp;&nbsp;doing_clothes —<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;thought(i_had * help)<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;but they !satisfied<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;unless i_picked(cotton) <br>
+                                myself<br>
+                              }<br><br>
+                              
+                              system_check:// racism {<br>
+                                &nbsp&nbspbroke:// {<br>
+                                    &nbsp&nbsp&nbsp&nbsp“don’t_touch * anything<br>
+                                    &nbsp&nbsp&nbsp&nbsp&nbsp&nbspin_the_store”<br>
+                                    &nbsp&nbsp}<br>
+                                    &nbsp&nbsprich:// {<br>
+                                        &nbsp&nbsp&nbsp&nbsp“come_in — please<br>
+                                        &nbsp&nbsp&nbsp&nbsp&nbsp&nbspbuy_more”<br>
+                                        &nbsp&nbsp}<br>
+                              }<br><br>
+                              
+                              user_desire:// what(you_want) {<br>
+                                &nbsp&nbsp a_Bentley? * a_fur(coat)<br>
+                                &nbsp&nbsp&nbsp&nbspa_diamond(chain)<br><br>
+                              
+                                &nbsp&nbspstatus:// “all_you_blacks_want<br>
+                                &nbsp&nbsp&nbsp&nbspall_the_same(things)”<br>
+                              }<br><br>
+                              
+                              history:// logic {<br>
+                                &nbsp&nbspused_to:// (only_be) ***<br>
+                                &nbsp&nbsp&nbsp&nbspnow_everybody(playin')<br>
+                                &nbsp&nbsp&nbsp&nbsp&nbsp&nbspspendin' * everything<br>
+                                &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp on(Alexander_Wang)<br>
+                              }<br><br>
+                              
+                              status:// [NEW_SLAVES]<br><br>
+                              
+                              [bridge_01]:// {<br>
+                                &nbsp&nbspif (vision == true) {<br>
+                                    &nbsp&nbsp&nbsp&nbspsee:// leaders * followers<br>
+                                    &nbsp&nbsp&nbsp&nbspprefer:// a_dick >><br>
+                                    than_a(swallow­er)<br>
+                                    &nbsp&nbsp}<br><br>
+                                
+                                    &nbsp&nbspif (vision == true) {<br>
+                                        &nbsp&nbsp&nbsp&nbspsee:// leaders * followers<br>
+                                        &nbsp&nbsp&nbsp&nbspprefer:// a_dick >><br> than_a(swallow­er)<br>
+                                        &nbsp&nbsp }<br>
+                              }<br><br>
+                              
+                              [verse_02]:// logic_rebellion {<br>
+                                &nbsp&nbspaction:// throw(Maybach_keys)<br>
+                                &nbsp&nbspstate:// wear * heart(on_sleeve)<br><br>
+                              
+                                &nbsp&nbspi_know:// we(the_new_slaves)<br>
+                                &nbsp&nbspi_see:// blood * on_the(leaves)<br>
+                                &nbsp&nbsp&nbsp&nbspx4_repeat<br><br>
+                              
+                                &nbsp&nbspresponse:// hate(at_me)<br>
+                                &nbsp&nbsp&nbsp&nbsptarget:// stay(at_ease)<br><br>
+                              
+                                &nbsp&nbspexec:// fuck(you * corporation)<br>
+                                &nbsp&nbsp&nbsp&nbspstatus:// y'all_*** !<br>
+                                control(me)<br><br>
+                              
+                                &nbsp&nbspi_know:// we(the_new_slaves)<br>
+                                &nbsp&nbspi_know:// we(the_new_slaves)<br><br>
+                              
+                                &nbsp&nbspmode:// wild(the_***_out)<br>
+                                &nbsp&nbsp&nbsp&nbspcall:// Bobby(Boucher)<br><br>
+                              
+                                &nbsp&nbspverify:// pussy(!free)<br>
+                                &nbsp&nbsp&nbsp&nbspidentity:// you_*** * pussy !=<br> me<br><br>
+                              
+                                &nbsp&nbspinput:// contracts(at_me)<br>
+                                &nbsp&nbsp&nbsp&nbsperror:// that_***_can't(read)<br><br>
+                              
+                                &nbsp&nbspoutput:// some(Maybach_keys)<br>
+                                &nbsp&nbsp&nbsp&nbspstate:// ***_it — c'est(la_vie)<br><br>
+                              
+                                &nbsp&nbspi_know:// we(the_new_slaves)<br>
+                                &nbsp&nbsp&nbsp&nbspaccess:// y'all_***<br> !f***(with_me)<br>
+                                &nbsp&nbsp&nbsp&nbspaccess:// y'all_***<br> !f***(with_Ye)<br><br>
+                              
+                                &nbsp&nbspprotocol:// move(family)<br>
+                                &nbsp&nbsp&nbsp&nbsplocation:// out_the(country)<br>
+                                &nbsp&nbsp&nbsp&nbspvisibility:// null<br><br>
+                              
+                                &nbsp&nbspaction:// grab(reporters)<br>
+                                &nbsp&nbsp&nbsp&nbspexecute:// smash(recorders)<br><br>
+                              
+                                &nbsp&nbspwarning:// they_confuse(us)<br>
+                                &nbsp&nbsp&nbsp&nbspdata:// bullshit *<br> (New_World_Order)<br><br>
+                              
+                                &nbsp&nbspnetwork:// DEA * CCA {<br>
+                                    &nbsp&nbsp&nbsp&nbspprocess:// lock_***(up)<br>
+                                    &nbsp&nbsp&nbsp&nbspfactory:// make(new_slaves)<br>
+                                    &nbsp&nbsp}<br><br>
+                              
+                                    &nbsp&nbsplocation:// private_prison {<br>
+                                        &nbsp&nbsp&nbsp&nbspget:// peace(today)<br>
+                                        &nbsp&nbsp&nbsp&nbspowner_status://<br> Hamptons(braggin')<br>
+                                        &nbsp&nbsp}<br><br>
+                              
+                                        &nbsp&nbsptrigger:// fuck(Hampton_house)<br>
+                                        &nbsp&nbsp&nbsp&nbspaction:// came(on_her_blouse)<br>
+                                        &nbsp&nbsp&nbsp&nbsp&nbsp&nbspposition:// Hampton(mouth) >><br> **<br><br>
+                              
+                                        &nbsp&nbspaction:// turn(shit_up)<br>
+                                        &nbsp&nbsp&nbsp&nbspaction:// tear(shit_down)<br>
+                                        &nbsp&nbsp&nbsp&nbspaction:// air(shit_out)<br><br>
+                              
+                                        &nbsp&nbspquery:// what(they_gon_say_now?)<br>
+                                        &nbsp&nbsp}<br><br>
+                              
+                              [bridge_02]:// glitch_loop {<br>
+                                &nbsp&nbspnothing * bad<br>
+                                &nbsp&nbsp&nbsp&nbspnothing >> bad<br>
+                                &nbsp&nbsp&nbsp&nbsp&nbsp&nbspnoth— <br><br>
+                              
+                                &nbsp&nbspnoth-noth— 'ing * bad<br>
+                                &nbsp&nbsp&nbsp&nbspnoth— (noth-noth—)<br><br>
+                              
+                                &nbsp&nbspbad * nothing(bad)<br>
+                                &nbsp&nbsp&nbsp&nbspnothing >> bad<br>
+                                &nbsp&nbspnothing—<br>
+                              }<br><br>
+                              
+                              [outro]:// ye_execution {<br>
+                                &nbsp&nbsploop:// !end(this_fight)<br>
+                                &nbsp&nbsp&nbsp&nbsptime:// !this_time(again)<br><br>
+                              
+                                &nbsp&nbsptimer:// so_long * so_long<br>
+                                &nbsp&nbsp&nbsp&nbspstatus:// !survive<br><br>
+                              
+                                &nbsp&nbspstate:// !dying<br>
+                                &nbsp&nbsp&nbsp&nbspstate:// !lose<br>
+                                &nbsp&nbsp&nbsp&nbsp&nbsp&nbspi_can't >> lose(no)<br><br>
+                              
+                                &nbsp&nbsplogic:// i_can't<br>
+                                &nbsp&nbsp&nbsp&nbspleave(it) >> to(you)<br><br>
+                              
+                                &nbsp&nbspaction:// get(too_high)<br>
+                                &nbsp&nbsp&nbsp&nbspstatus:// again(true)<br>
+                              }<br><br>
+                              
+                              /* --- PRIVACY POLICY --- */<br><br>
+                              
+                              privacy:// cult_config {<br>
+                                &nbsp&nbspon_signup:// {<br>
+                                    &nbsp&nbsp&nbsp&nbspaccess(material)<br>
+                                    &nbsp&nbsp&nbsp&nbsp&nbsp&nbsptype:// !public >> we_site<br>
+                                    &nbsp&nbsp}<br><br>
+                              
+                                    &nbsp&nbspdata_handler:// {<br>
+                                        &nbsp&nbsp&nbsp&nbspstore * process<br>
+                                        &nbsp&nbsp&nbsp&nbsp&nbsp&nbspinfo:// personal >> user<br>
+                                        &nbsp&nbsp&nbsp&nbsppurpose:// stay_in_touch<br>
+                                        &nbsp&nbsp&nbsp&nbsp&nbsp&nbspvia:// email<br>
+                                        &nbsp&nbsp}<br><br>
+                              
+                                        &nbsp&nbsprequest_deletion:// {<br>
+                                            &nbsp&nbsp&nbsp&nbspaction:// remove(info)<br>
+                                            &nbsp&nbsp&nbsp&nbspcontact:// info@cult.project<br>
+                                            &nbsp&nbsp}<br><br>
+                              
+                                            &nbsp&nbsptracking:// !follow<br>
+                                            &nbsp&nbsp&nbsp&nbsparound >> internet<br>
+                                            &nbsp&nbsp&nbsp&nbsp&nbsp&nbspsearch_history:// !tracked<br>
+                                            &nbsp&nbsp}<br><br>
+                              
+                                            &nbsp&nbspmonetization:// {<br>
+                                                &nbsp&nbsp&nbsp&nbspprofile_sold:// false<br>
+                                                &nbsp&nbsp&nbsp&nbspdata_sharing:// false<br>
+                                                &nbsp&nbsp&nbsp&nbspstate:// stay(private)<br>
+                                                &nbsp&nbsp&nbsp&nbsp<br>
+                                                &nbsp&nbsp}<br>
+                              }
+                        </p>
+                   </div>
+                </div>
+            </main>
+        </div>
+
+
+        <div class="container crt-main container-footer">
+            <footer>
+                <video crossorigin="anonymous" preload="none" data-video-viewport="on" data-video-no-loop="true" data-src="media__footer-vid-Black.webm" class="footer-vid" muted playsinline webkit-playsinline></video>
+                <div class="footer__wrapper grid-main">
+                    <div class="footer__text-wrapper el1">
+                        <span>
+                            <p>://</p>
+                            <p>how much</p>
+                        </span>
+                        <p>       
+                            do I not</p>
+                        <p>give a fuck?</p>
+
+                        <span>
+                            <p>**</p>
+                            <p>Let me show you</p>
+                        </span>
+                        <p>right now</p>
+                        <p>'fore you
+                            </p>
+                        <p>
+                            give it up.
+                        </p>
+                    </div>
+
+                    <div class="footer__text-wrapper el2">
+                        <p>
+                            [2]
+                        </p>
+                    </div>
+
+                    <div class="footer__text-wrapper el3">
+                        <p>
+                            <span>telegram</span>
+                        </p>
+                        <p>
+                            <span>instagram</span>
+                        </p>
+                    </div>
+
+                    <div class="footer__text-wrapper el4">
+                        <p>
+                            ye
+                        </p>
+                    </div>
+
+                    <div class="footer__text-wrapper el5">
+                        <p>
+                            <span>behance</span>
+                        </p>
+                        <p>
+                            <span>dprofile</span>
+                        </p>
+                    </div>
+
+                    <div class="footer__text-wrapper el6">
+                        <p>
+                            [1]
+                        </p>         
+                    </div>
+
+                    <div class="footer__svg-wrapper el1">
+                        <span>
+                            <p>Thank god</p>
+                            <p>i’m based</p>
+                        </span>
+                        
+                    </div>
+
+                    <div class="footer__svg-wrapper el3">
+                        <p>#tybg</p>
+                    </div>
+
+
+                    <div class="footer__svg-wrapper el2 ">
+                        <img src="img__footer__footer-img1.svg" alt="" decoding="async">
+                        <img src="img__footer__footer-img2.svg" alt="" decoding="async">
+                        <img src="img__footer__footer-img3.svg" alt="" decoding="async">
+                    </div>
+
+                    <div class="footer__text-wrapper el7">
+                        <a href="/policy">
+                            slavery<br>
+                            statement
+                        </a>
+                    </div>
+
+                    <div class="footer__text-wrapper el8">
+                      
+                        <p>©2006</p>
+                        <p class="cult-credit">
+                            <a class="cult-credit__link" href="https://zyberlane.com" target="_blank" rel="noopener">Presented by Zyberlane ↗</a>
+                            <button class="cult-credit__open" type="button" data-cult-credits-open aria-haspopup="dialog" aria-controls="cult-credits-card" aria-label="Credits, terms and copyright"></button>
+                        </p>
+                        <p class="cult-credit cult-credit__concept">concept project</p>
+                    </div>
+
+                </div>
+           
+            </footer>
+
+        </div>
+        <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute; width:0; height:0;">
+            <defs>
+          
+              <filter id="threshold-main"
+                x="-50%" y="-50%" width="200%" height="200%">
+                
+                <feGaussianBlur in="SourceGraphic" stdDeviation="50" result="blur"/>
+                
+                <feColorMatrix in="blur" type="matrix" values="
+                  1 0 0 0 0
+                  0 1 0 0 0
+                  0 0 1 0 0
+                  0 0 0 255 -140
+                "/>
+          
+              </filter>
+          
+              
+          
+            </defs>
+          </svg>
+    </div>
+
+    <script src="js__site-audio.js?v=cult192-exp02-polish2"></script>
+    <script src="js__dj-audio.js?v=cult192-exp02-polish2"></script>
+    <script src="js__media-manifest.js?v=cult192-yandex-20260913"></script>
+<script src="js__experiment-codecs.js?v=cult192-exp02-polish2"></script>
+    <script src="js__media-runtime.js?v=cult192-yandex-20260913"></script>
+    <script src="js__vendor__gsap.min.js?v=cult192-5"></script>
+    <script src="js__vendor__ScrollTrigger.min.js?v=cult192-5"></script>
+    <script src="js__vendor__lenis.min.js?v=cult192-5"></script>
+    <script src="js__mode.js?v=cult192-exp02-earth225"></script>
+<script src="js__main.js?v=cult192-5"></script>
+    <script src="js__time.js?v=cult192-5"></script>
+  <script>
+    (function () {
+      if (Object.prototype.hasOwnProperty.call(window, "TELEGRAM_SEND_PROXY")) return;
+      window.TELEGRAM_SEND_PROXY = "/api/telegram-send.php";
+    })();
+
+
+  </script>
+  <script src="js__vendor__axios.min.js?v=cult192-5"></script>
+  <script src="js__forms.js?v=cult192-9"></script>
+<script src="js__formpop.js?v=cult192-9"></script>
+  <script src="js__header-pop.js?v=cult192-9"></script>
+  <script src="js__lead-pop.js?v=cult192-9"></script>
+  
+  <script src="js__video-viewport.js?v=cult192-5"></script>
+<script src="js__threshold-sec.js?v=cult192-5"></script>
+<script src="js__parralax.js?v=cult192-exp02-polish2"></script>
+<script src="js__refinements.js?v=cult192-exp02-polish2"></script>
+<script src="js__cursor.js?v=cult192-8"></script>
+<script src="js__fixes-v9.js?v=cult192-9"></script>
+<script src="js__logo.js?v=cult192-9"></script>
+
+    <!-- Zyberlane credits: the last thing on the page, reached from the footer "i". -->
+    <div class="cult-credits-card" id="cult-credits-card" role="dialog" aria-modal="true" aria-labelledby="cult-credits-title" hidden>
+      <div class="cult-credits-card__veil" data-cult-credits-close aria-hidden="true"></div>
+      <div class="cult-credits-card__panel" role="document">
+        <div class="cult-credits-card__head">
+          <div>
+            <p class="cult-credits-card__kicker">project://cult</p>
+            <p class="cult-credits-card__title" id="cult-credits-title">credits, terms &amp; copyright</p>
+          </div>
+          <button class="cult-credits-card__close" type="button" data-cult-credits-close aria-label="Close credits">close</button>
+        </div>
+        <section>
+          <p class="cult-credits-card__h">credits</p>
+          <dl>
+            <div><dt>concept &amp; build</dt><dd>Zyberlane</dd></div>
+            <div><dt>inspired by</dt><dd>cult &mdash; project://cult, Miami / Moscow</dd></div>
+            <div><dt>motion</dt><dd>GSAP 3 with ScrollTrigger, Lenis smooth scroll</dd></div>
+            <div><dt>typefaces</dt><dd>Trade Gothic Next LT Pro Condensed, Geist Mono</dd></div>
+          </dl>
+        </section>
+        <section>
+          <p class="cult-credits-card__h">concept project</p>
+          <p>This is an independent concept recreation of cult's site, rebuilt for portfolio and demonstration purposes. It is not affiliated with, sponsored by or endorsed by cult. The project films, stills and audio belong to their respective owners and appear only as part of the recreation.</p>
+        </section>
+        <section>
+          <p class="cult-credits-card__h">terms</p>
+          <p>No commercial use is made of this site. The contact form is a visual demonstration: it is not connected to any inbox, and nothing you type is stored or sent.</p>
+          <p>The experience is provided as it is, without warranty of any kind.</p>
+        </section>
+        <section>
+          <p class="cult-credits-card__h">copyright</p>
+          <p>cult's name, project films, artwork and audio belong to cult and their collaborators. The recreation's own code, adaptation and written copy are &copy; Zyberlane, 2026.</p>
+        </section>
+        <section>
+          <p class="cult-credits-card__h">privacy</p>
+          <p>No analytics, no trackers, no cookies, no accounts. Nothing is collected beyond what your browser loads to show the page.</p>
+        </section>
+        <p class="cult-credits-card__foot">presented by Zyberlane &middot; zyberlane.com</p>
+      </div>
+    </div>
+
+<script src="js__credits.js?v=1" defer></script>
+</body>
+</html>
