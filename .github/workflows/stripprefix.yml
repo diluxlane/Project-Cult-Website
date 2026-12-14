@@ -1,0 +1,33 @@
+name: stripprefix
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  strip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Strip uploader prefixes from the banded media folders
+        run: |
+          python3 - <<'PY'
+          import os, re, glob
+          n = 0
+          for d in ('media/m', 'media/md', 'media/p'):
+              for f in glob.glob(d + '/*'):
+                  b = os.path.basename(f)
+                  m = re.match(r'^\d+-(.+)$', b)
+                  if m:
+                      os.replace(f, os.path.join(d, m.group(1)))
+                      n += 1
+          print('renamed', n)
+          wf = '.github/workflows/stripprefix.yml'
+          if os.path.exists(wf):
+              os.remove(wf)
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name "diluxlane"
+          git config user.email "dilux@zyberlane.com"
+          git add -A
+          git commit -m "Strip upload prefixes from banded media" || echo "nothing to commit"
+          git push
