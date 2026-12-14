@@ -10,10 +10,24 @@
   window.CultVisualsReady = new Promise(function (resolve) { finishVisuals = resolve; });
   var modeSelectors = '.lead__video,.footer-vid,.leadpop__video,.policy__ye-video,.error__bg';
 
+  // Banded sources: phones get the small encode, tablets the mid one, large
+  // screens the original. Falls back to the original when a band is missing.
+  function viewportBand() {
+    var w = window.innerWidth || document.documentElement.clientWidth || 1024;
+    if (w <= 768) return 'mobile';
+    if (w <= 1280) return 'mid';
+    return '';
+  }
+  function bandSource(entry, band) {
+    if (!band) return '';
+    return supportsWebm ? (entry[band + 'Webm'] || '') : (entry[band + 'Mp4'] || '');
+  }
   function resolve(url) {
     if (!url) return '';
     var entry = manifest.sources[url];
     if (!entry) return url;
+    var banded = bandSource(entry, viewportBand());
+    if (banded) return banded;
     // Native WebKit palette renders the regular-size H.264 mask, avoiding
     // enlarged VP9 textures on phone GPUs and broken SVG video filters.
     if (entry.asciiKey && window.CultNativePalette?.enabled) return entry.mp4;
@@ -41,6 +55,14 @@
   }
   function load(video, url, preload) {
     if (url) video.setAttribute('data-src', url);
+    var raw = video.getAttribute('data-src') || video.getAttribute('src') || '';
+    if (video.matches(modeSelectors)) {
+      raw = document.body.classList.contains('crazy-mode') ? raw.replace('-Black', '-Green') : raw.replace('-Green', '-Black');
+    }
+    var posterEntry = manifest.sources[raw];
+    if (posterEntry && posterEntry.poster && video.getAttribute('poster') !== posterEntry.poster) {
+      video.setAttribute('poster', posterEntry.poster);
+    }
     var src = desiredSource(video);
     if (!src) return;
     // Cross-origin video masks must remain readable by WebKit's GPU palette.
