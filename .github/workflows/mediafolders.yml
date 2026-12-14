@@ -1,0 +1,37 @@
+name: mediafolders
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move uploaded media into its banded folders
+        run: |
+          python3 - <<'PY'
+          import os, glob, shutil
+          for d in ('media/m', 'media/md', 'media/p'):
+              os.makedirs(d, exist_ok=True)
+          moved = 0
+          for f in sorted(glob.glob('*')):
+              if not os.path.isfile(f):
+                  continue
+              if f.lower().endswith('.webp'):
+                  shutil.move(f, 'media/p/' + f); moved += 1
+              elif f.startswith('md-'):
+                  shutil.move(f, 'media/md/' + f); moved += 1
+              elif f.lower().endswith(('.webm', '.mp4')):
+                  shutil.move(f, 'media/m/' + f); moved += 1
+          print('moved', moved)
+          wf = '.github/workflows/mediafolders.yml'
+          if os.path.exists(wf):
+              os.remove(wf)
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name "diluxlane"
+          git config user.email "dilux@zyberlane.com"
+          git add -A
+          git commit -m "Sort banded media into folders" || echo "nothing to commit"
+          git push
