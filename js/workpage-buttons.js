@@ -195,14 +195,14 @@ document.addEventListener('DOMContentLoaded', function () {
   // baseIndex: 0..7 соответствует work-project-img1..img8
   // Правь пути под свои реальные файлы (.webp/.png).
   var VIDEO_POSTERS = [
-    '/img/work/work-project-img4.webp',
-    '/img/work/work-project-img1.webp',
-    '/img/work/work-project-img3.webp',
-    '/img/work/work-project-img2.webp',
-    '/img/work/work-project-img8.webp',
-    '/img/work/work-project-img5.webp',
-    '/img/work/work-project-img6.webp',
-    '/img/work/work-project-img7.webp'
+    '/Project-Cult-Website/img/work/work-project-img4.webp',
+    '/Project-Cult-Website/img/work/work-project-img1.webp',
+    '/Project-Cult-Website/img/work/work-project-img3.webp',
+    '/Project-Cult-Website/img/work/work-project-img2.webp',
+    '/Project-Cult-Website/img/work/work-project-img8.webp',
+    '/Project-Cult-Website/img/work/work-project-img5.webp',
+    '/Project-Cult-Website/img/work/work-project-img6.webp',
+    '/Project-Cult-Website/img/work/work-project-img7.webp'
   ];
 
   /* ------------------------------------------------

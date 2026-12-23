@@ -612,12 +612,12 @@ function init() {
      Левые пад/клавиши 1–6: cult1.mp3 … cult6.mp3 по индексу. */
 
   var defaultPadSounds = [
-    '/music/dj/cult1.mp3',
-    '/music/dj/cult2.mp3',
-    '/music/dj/cult3.mp3',
-    '/music/dj/cult4.mp3',
-    '/music/dj/cult5.mp3',
-    '/music/dj/cult6.mp3'
+    '/Project-Cult-Website/music/dj/cult1.mp3',
+    '/Project-Cult-Website/music/dj/cult2.mp3',
+    '/Project-Cult-Website/music/dj/cult3.mp3',
+    '/Project-Cult-Website/music/dj/cult4.mp3',
+    '/Project-Cult-Website/music/dj/cult5.mp3',
+    '/Project-Cult-Website/music/dj/cult6.mp3'
   ];
 
   function playPadSoundSrc(src) { if (window.CultDJ) CultDJ.play(src, false); }

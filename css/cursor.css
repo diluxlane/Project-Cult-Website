@@ -12,7 +12,7 @@
       [role="checkbox"], [role="radio"], [role="switch"], [role="tab"], [role="link"],
       [onclick], .header__inner-el.el6, .header__inner-el.el8,
       .work__right-card, .workpage__btn, .playg__card, [data-cult-gta-hover]) * {
-    cursor: url("/img/cursor/gta-pointer.png") 9 2,
-            url("/img/cursor/gta-pointer.cur") 9 2, pointer !important;
+    cursor: url("/Project-Cult-Website/img/cursor/gta-pointer.png") 9 2,
+            url("/Project-Cult-Website/img/cursor/gta-pointer.cur") 9 2, pointer !important;
   }
 }

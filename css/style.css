@@ -1179,14 +1179,14 @@ p.is-live-typing::after {
   display: flex;
   align-items: stretch;
   justify-content: flex-start;
-  background-image: url("/img/work/work-frame.svg");
+  background-image: url("/Project-Cult-Website/img/work/work-frame.svg");
   background-size: 100% 100%;
   background-repeat: no-repeat;
   background-position: center;
   padding: 0.56vw;
 }
 .crazy-mode .work__right-card-img-container{
-  background-image: url("/img/work/work-frame-alt.svg");
+  background-image: url("/Project-Cult-Website/img/work/work-frame-alt.svg");
 }
 /* difference + crazy-mode p (#000) on red bg → красный текст на красном; на мобиле mix-blend задан явно */
 .crazy-mode .work__left-text-wrapper {
@@ -3121,28 +3121,28 @@ p.is-live-typing::after {
   opacity: 0;
 }
 .workpage__btn.el1{
-  background-image: url(/img/workpage/workpage-img1.webp);
+  background-image: url(/Project-Cult-Website/img/workpage/workpage-img1.webp);
 }
 .workpage__btn.el2{
-  background-image: url(/img/workpage/workpage-img2.webp);
+  background-image: url(/Project-Cult-Website/img/workpage/workpage-img2.webp);
 }
 .workpage__btn.el3{
-  background-image: url(/img/workpage/workpage-img3.webp);
+  background-image: url(/Project-Cult-Website/img/workpage/workpage-img3.webp);
 }
 .workpage__btn.el4{
-  background-image: url(/img/workpage/workpage-img4.webp);
+  background-image: url(/Project-Cult-Website/img/workpage/workpage-img4.webp);
 }
 .workpage__btn.el5{
-  background-image: url(/img/workpage/workpage-img5.webp);
+  background-image: url(/Project-Cult-Website/img/workpage/workpage-img5.webp);
 }
 .workpage__btn.el6{
-  background-image: url(/img/workpage/workpage-img6.webp);
+  background-image: url(/Project-Cult-Website/img/workpage/workpage-img6.webp);
 }
 .workpage__btn.el7{
-  background-image: url(/img/workpage/workpage-img7.webp);
+  background-image: url(/Project-Cult-Website/img/workpage/workpage-img7.webp);
 }
 .workpage__btn.el8{
-  background-image: url(/img/workpage/workpage-img8.webp);
+  background-image: url(/Project-Cult-Website/img/workpage/workpage-img8.webp);
 }
 .workpage__btn-frame{
   width: 7.50vw;
@@ -5799,14 +5799,14 @@ html.policy-crt-fix .crt-main::after {
   display: flex;
   align-items: stretch;
   justify-content: flex-start;
-  background-image: url(/img/work/work-frame-mob.svg);
+  background-image: url(/Project-Cult-Website/img/work/work-frame-mob.svg);
   background-size: 100% 100%;
   background-repeat: no-repeat;
   background-position: center;
   padding: 2vw;
 }
 .crazy-mode .work__right-card-img-container{
-  background-image: url(/img/work/work-frame-mob-alt.svg);
+  background-image: url(/Project-Cult-Website/img/work/work-frame-mob-alt.svg);
 }
 /* The mobile frame is taller than the source images. Fill it without
    stretching; the halftone renderer uses the same centered cover crop. */
@@ -8584,8 +8584,8 @@ html.safari-no-text-noise .main__blur {
   a, button, [role="button"], [role="option"], label,
   .header__nav-link, .header__inner-el.el8, .work__right-card,
   .playg__card, .workpage__btn {
-    cursor: url("/img/cursor/gta-pointer.png") 9 2,
-            url("/img/cursor/gta-pointer.cur") 9 2, pointer !important;
+    cursor: url("/Project-Cult-Website/img/cursor/gta-pointer.png") 9 2,
+            url("/Project-Cult-Website/img/cursor/gta-pointer.cur") 9 2, pointer !important;
   }
 }
 

@@ -17,17 +17,17 @@
           else video.src = src.replace("-Black", "-Green");
           // Motto: переключаем постер для preload="none"
           if (poster.indexOf("motto-poster.webp") !== -1) {
-            video.setAttribute("poster", "/img/motto/motto-poster-green.webp?v=cult192-exp02-earth225");
+            video.setAttribute("poster", "/Project-Cult-Website/img/motto/motto-poster-green.webp?v=cult192-exp02-earth225");
           }
           // fallback, если poster задан без точного имени
           else if (video.classList.contains("motto__video")) {
-            video.setAttribute("poster", "/img/motto/motto-poster-green.webp?v=cult192-exp02-earth225");
+            video.setAttribute("poster", "/Project-Cult-Website/img/motto/motto-poster-green.webp?v=cult192-exp02-earth225");
           }
           // Lead: в crazy используем альтернативный постер
           if (poster.indexOf("lead-poster.webp") !== -1) {
-            video.setAttribute("poster", "/img/lead/lead-poster-alt.webp?v=cult192-exp02-earth225");
+            video.setAttribute("poster", "/Project-Cult-Website/img/lead/lead-poster-alt.webp?v=cult192-exp02-earth225");
           } else if (video.classList.contains("lead__video")) {
-            video.setAttribute("poster", "/img/lead/lead-poster-alt.webp?v=cult192-exp02-earth225");
+            video.setAttribute("poster", "/Project-Cult-Website/img/lead/lead-poster-alt.webp?v=cult192-exp02-earth225");
           }
           if (!window.CultMedia) video.load();
         }
@@ -35,15 +35,15 @@
         if (window.CultMedia) CultMedia.setSource(video, src.replace("-Green", "-Black"));
         else video.src = src.replace("-Green", "-Black");
         if (poster.indexOf("motto-poster-green.webp") !== -1) {
-          video.setAttribute("poster", "/img/motto/motto-poster.webp?v=cult192-exp02-earth225");
+          video.setAttribute("poster", "/Project-Cult-Website/img/motto/motto-poster.webp?v=cult192-exp02-earth225");
         }
         else if (video.classList.contains("motto__video")) {
-          video.setAttribute("poster", "/img/motto/motto-poster.webp?v=cult192-exp02-earth225");
+          video.setAttribute("poster", "/Project-Cult-Website/img/motto/motto-poster.webp?v=cult192-exp02-earth225");
         }
         if (poster.indexOf("lead-poster-alt.webp") !== -1) {
-          video.setAttribute("poster", "/img/lead/lead-poster.webp?v=cult192-exp02-earth225");
+          video.setAttribute("poster", "/Project-Cult-Website/img/lead/lead-poster.webp?v=cult192-exp02-earth225");
         } else if (video.classList.contains("lead__video")) {
-          video.setAttribute("poster", "/img/lead/lead-poster.webp?v=cult192-exp02-earth225");
+          video.setAttribute("poster", "/Project-Cult-Website/img/lead/lead-poster.webp?v=cult192-exp02-earth225");
         }
         if (!window.CultMedia) video.load();
       }

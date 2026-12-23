@@ -106,7 +106,7 @@
   }
   function sources() {
     var list = new Map();
-    for (var i = 1; i <= 6; i++) list.set('/music/dj/cult' + i + '.mp3', false);
+    for (var i = 1; i <= 6; i++) list.set('/Project-Cult-Website/music/dj/cult' + i + '.mp3', false);
     document.querySelectorAll('.pascalpop__dj-right-btn[data-sound]').forEach(function (button) {
       list.set(button.getAttribute('data-sound'), button.getAttribute('data-pad-action') === 'track');
     });
